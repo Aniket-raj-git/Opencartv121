@@ -1,0 +1,206 @@
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+[TestNG] Running:
+  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml
+
+{"@timestamp":"2025-08-05T06:00:33.722Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-05T06:06:07.999Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-05T06:06:31.216Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-05T06:19:49.650Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-05T06:20:46.855Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-05T06:24:53.633Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:27:02.459Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:27:49.241Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:28:56.091Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:36:06.453Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:39:10.770Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:40:02.011Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:40:52.819Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:41:11.920Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:42:53.367Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:43:35.126Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:46:52.036Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:47:59.083Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.745Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.753Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 5 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.754Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.754Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.755Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.755Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.755Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.755Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.756Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.756Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.756Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.756Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.756Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.757Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.757Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.757Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.758Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.758Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.758Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.759Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.761Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.761Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.761Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.762Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.762Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.763Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.764Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.764Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.764Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.764Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.770Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /tmp/testng-eclipse--2052412516/testng-customsuite.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.826Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.967Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.jq.Main@6f89f665: 66 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.979Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.FailedReporter@78dc4696: 11 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.987Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.XMLReporter@48b0e701: 8 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.992Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.EmailableReporter2@61942c1: 4 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.999Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@701a32: 7 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:48:49.999Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.internal.ExitCodeListener@39aa45a1: 0 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:22.362Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.264Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.273Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 6 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.274Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.275Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.275Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.275Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.276Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.276Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.277Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.277Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.277Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.278Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.278Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.278Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.279Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.279Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.280Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.281Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.281Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.281Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.284Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.285Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.285Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.285Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.286Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.286Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.287Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.287Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.288Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.288Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.295Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /tmp/testng-eclipse--400149142/testng-customsuite.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.333Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.423Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.jq.Main@6f89f665: 36 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.435Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.FailedReporter@78dc4696: 12 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.442Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.XMLReporter@48b0e701: 7 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.448Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.EmailableReporter2@61942c1: 5 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.455Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@701a32: 7 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:50:50.456Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.internal.ExitCodeListener@39aa45a1: 0 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T05:51:25.074Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:15:14.366Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:16:27.051Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:23.907Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.341Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.366Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 17 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.370Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.371Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.371Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.372Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.372Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.372Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.373Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.373Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.373Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.373Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.374Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.374Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.374Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.374Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.377Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.380Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.380Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.381Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.383Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.386Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 1 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.386Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.386Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.387Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.388Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.389Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.390Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.390Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.390Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] MethodGroupsHelper.sortMethods() took 0 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.401Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /tmp/testng-eclipse-491918804/testng-customsuite.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.454Z","ecs.version":"1.2.0","log.level":"INFO","message":"[Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.572Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.jq.Main@df1cff6: 42 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.583Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.FailedReporter@502f8b57: 10 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.591Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.XMLReporter@241a0c3a: 7 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.597Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.EmailableReporter2@6f63c44f: 6 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.611Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@39aa45a1: 14 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:21:37.612Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Time taken by org.testng.internal.ExitCodeListener@73aff8f1: 0 ms","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:24:35.863Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:24:59.739Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:29:44.972Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:55:32.609Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T06:56:49.653Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T07:40:38.830Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T07:42:53.343Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T09:17:03.242Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T13:54:25.050Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T13:54:28.775Z","ecs.version":"1.2.0","log.level":"WARN","message":"Unable to call close() on a package that hasn't been fully opened yet","process.thread.name":"main","log.logger":"org.apache.poi.openxml4j.opc.OPCPackage"}
+{"@timestamp":"2025-08-07T13:59:51.394Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T13:59:53.939Z","ecs.version":"1.2.0","log.level":"WARN","message":"Unable to call close() on a package that hasn't been fully opened yet","process.thread.name":"main","log.logger":"org.apache.poi.openxml4j.opc.OPCPackage"}
+{"@timestamp":"2025-08-07T14:07:51.379Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T14:07:53.836Z","ecs.version":"1.2.0","log.level":"WARN","message":"Unable to call close() on a package that hasn't been fully opened yet","process.thread.name":"main","log.logger":"org.apache.poi.openxml4j.opc.OPCPackage"}
+{"@timestamp":"2025-08-07T14:14:51.031Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T14:19:48.943Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T14:21:03.032Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T14:21:45.357Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T17:39:10.074Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T17:42:14.511Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
+{"@timestamp":"2025-08-07T17:45:10.125Z","ecs.version":"1.2.0","log.level":"INFO","message":"[TestNG] Running:\n  /home/agami-l62/eclipse-workspace/Opencartv121/src/test/java/testCases/testng.xml\n","process.thread.name":"main","log.logger":"org.testng.internal.Utils"}
